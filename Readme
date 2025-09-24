@@ -1,0 +1,27 @@
+{
+  "development": {
+   "username": "manju",
+    "password": "Manju@123",
+    "database": "majushree",
+    "host": "testing.100billionrealestate.com",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "manju",
+    "password": "Manju@123",
+    "database": "majushree",
+    "host": "testing.100billionrealestate.com",
+    "dialect": "mysql"
+  },
+  "production": {
+   "username": "manju",
+    "password": "Manju@123",
+    "database": "majushree",
+    "host": "testing.100billionrealestate.com",
+    "dialect": "mysql"
+  }
+}
+
+
+
+

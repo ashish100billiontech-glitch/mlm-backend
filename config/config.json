@@ -1,0 +1,37 @@
+
+
+
+
+
+
+  {
+  "development": {
+    "username": "postgres",
+    "password": "MLM_1234##",
+    "database": "mlm",
+    "host": "database-1.cxyyg26ckml5.ap-south-1.rds.amazonaws.com",
+    "port": 5432,
+    "dialect": "postgres",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  },
+  "production": {
+    "username": "postgres",
+    "password": "MLM_1234##",
+    "database": "mlm",
+    "host": "database-1.cxyyg26ckml5.ap-south-1.rds.amazonaws.com",
+    "port": 5432,
+    "dialect": "postgres",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  }
+}
+

@@ -26,15 +26,58 @@ jspm_packages/
 # Optional npm cache directory
 .npm
 
-# dotenv environment files
+# dotenv environment files (secrets)
 .env
+.env.*.local
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-# Editor/OS files
+# Firebase / Google service account credentials (DO NOT commit)
+# - explicit file (your case)
+util/firebaseAdminSDK.json
+# - any .json credentials or keys under util
+util/*.json
+
+# Private keys and certs
+*.pem
+*.key
+*.p12
+*.jks
+*.crt
+*.cert
+
+# SSH
+.ssh/
+id_rsa
+id_rsa.pub
+
+# OS / Editor files
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
+*.swp
+*~ 
+
+# Coverage & test
+coverage/
+.nyc_output/
+
+# Temp
+tmp/
+temp/
+*.tmp
+
+# Uploads (if you prefer not to store user uploads in repo)
+uploads/
+public/uploads/
+
+# Logs produced by PM2, system etc.
+pids/
+*.pid
+
+# Package lock optional (if you want to ignore lockfile)
+# package-lock.json
+# yarn.lock

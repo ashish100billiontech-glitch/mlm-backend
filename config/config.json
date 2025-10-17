@@ -1,0 +1,31 @@
+{
+  "development": {
+    "username": "mlm2",
+    "password": "MLM_1234##",
+    "database": "mlm2",
+    "host": "database-2.cxyyg26ckml5.ap-south-1.rds.amazonaws.com",
+    "port": 3306,
+    "dialect": "mysql",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  },
+  "production": {
+    "username": "mlm2",
+    "password": "MLM_1234##",
+    "database": "mlm2",
+    "host": "database-2.cxyyg26ckml5.ap-south-1.rds.amazonaws.com",
+    "port": 3306,
+    "dialect": "mysql",
+    "dialectOptions": {
+      "ssl": {
+        "require": true,
+        "rejectUnauthorized": false
+      }
+    }
+  }
+}
+
